@@ -1,0 +1,35 @@
+# 小六壬占卜系统依赖库
+# 基于Tech_Design.md实现的Python Serverless后端
+
+# 核心依赖
+pydantic>=2.0.0          # 数据模型和验证
+typing-extensions>=4.0.0 # 类型注解扩展
+
+# 数据库相关（可选）
+sqlalchemy>=2.0.0        # ORM框架
+psycopg2-binary>=2.9.0   # PostgreSQL驱动
+alembic>=1.8.0           # 数据库迁移
+
+# 缓存相关（可选）
+redis>=4.0.0             # Redis客户端
+hiredis>=2.0.0           # Redis高性能解析器
+
+# Serverless相关
+aws-lambda-powertools[all]>=2.0.0  # AWS Lambda工具包（可选）
+
+# 开发和测试
+pytest>=7.0.0            # 测试框架
+pytest-asyncio>=0.21.0   # 异步测试支持
+black>=23.0.0            # 代码格式化
+flake8>=6.0.0            # 代码检查
+mypy>=1.0.0              # 静态类型检查
+
+# 日志和监控（可选）
+structlog>=23.0.0        # 结构化日志
+sentry-sdk>=1.0.0        # 错误追踪
+
+# 时间处理
+python-dateutil>=2.8.0   # 日期时间工具
+
+# JSON处理
+orjson>=3.8.0            # 高性能JSON处理（可选）
